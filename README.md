@@ -65,3 +65,7 @@ The intended backend boundary is `src/services/api.ts`. Replace demo storage cal
 - Invoice and payment screens are mock interfaces. No financial transaction or file download is performed.
 - Service prices, status totals, and sample records are fictional demo content, not service center claims.
 - Backend integration, server side authentication, real file uploads, and production data validation are not included.
+
+##public url
+
+**crser.netlify.app**
